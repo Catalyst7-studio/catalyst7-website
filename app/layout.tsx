@@ -22,11 +22,6 @@ export const metadata: Metadata = {
   description:
     "Catalyst 7 is a Pretoria-based creative-technology studio. Technology, production and consulting — one studio, three verticals.",
   metadataBase: new URL("https://catalyst7.co.za"),
-  icons: {
-    icon: "/logo.svg",
-    shortcut: "/logo.svg",
-    apple: "/logo.svg",
-  },
   openGraph: {
     siteName: "Catalyst 7",
     locale: "en_ZA",
